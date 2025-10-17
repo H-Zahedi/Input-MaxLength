@@ -1,0 +1,64 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(to bottom, #a3c9f1 0%, #7fb0e9 50%, #1e3a8a 100%);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  overflow-x: hidden;
+}
+
+.wrapper {
+ position: relative;
+  margin-top: 75px;
+  padding: 15px;
+  border-radius: 4px;
+  display: flex;
+  background-color: white;
+  justify-content: center;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+}
+.wrapper input {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 8px 35px;
+  outline: none;
+  transition: all 0.3s ease;
+  background-color: white;
+}
+
+/* فقط وقتی فوکوس می‌گیره */
+.wrapper input:focus {
+  border-color: transparent;
+  background-image: 
+    linear-gradient(white, white),
+    linear-gradient(to bottom, #a3c9f1 0%, #7fb0e9 50%, #1e3a8a 100%);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+}
+.wrapper svg {
+    position: absolute;
+    top: 24px;
+    left: 25px;
+    color: #ccc;
+}
+.wrapper:has(input:not(:placeholder-shown)) svg {
+  color: #1e3a8a;
+}
+.wrapper .counter {
+    position: absolute;
+    top: 22px;
+    right: 25px;
+    color: #ccc;
+}
+.wrapper:has(input:not(:placeholder-shown)) .counter {
+    color: #1e3a8a;
+}
+
+
+
